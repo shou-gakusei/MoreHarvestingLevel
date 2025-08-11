@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"                # Forge 47.x（1.20.1）
+license="MIT"
+
+[[mods]]
+modId="moreharvestinglevel"
+version="0.0.1"
+displayName="More Harvesting Level"
+description="Adds mining levels 5, 6 and 7 for datapack use."
+authors="whfwtf"
+displayTest="MATCH_VERSION"
+
+[[dependencies.moreharvestinglevel]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.moreharvestinglevel]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
