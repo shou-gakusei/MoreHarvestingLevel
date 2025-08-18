@@ -22,8 +22,8 @@ Perfect for modpack or datapack makers who need higher pickaxe levels.
 ---
 
 ## 📦 安装 / Installation  
-1. 把 **tieraddon-*.jar** 放入 **mods** 文件夹即可。  
-   Drop the **tieraddon-*.jar** into the **mods** folder.
+1. 把 **tieraddon-*.jar** 放入 **mods** 文件夹即可。  （尽量使用JDK21）
+   Drop the **tieraddon-*.jar** into the **mods** folder.（USE JDK21 PLS）
 
 2. 无需额外依赖！ / No extra dependencies!
 
